@@ -51,7 +51,7 @@ add("Network", "Ping", "ping -c 4 {0}", "Description shown in the app.",
 
 ## Safety
 
-Read each description before running a command. Some commands change your system (for example `netsh winsock reset`, `chkdsk /f /r`, or package updates). User input is validated and quoted before it is passed to the shell, but you run everything at your own risk.
+Read each description before running a command. Some commands change your system (for example `netsh winsock reset`, `chkdsk /f /r`, or package updates). User input is validated and quoted before it is passed to the shell.
 
 ## License
 
