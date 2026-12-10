@@ -1,8 +1,8 @@
 # Command Toolkit
 
-A small GUI that lists essential system and network commands, explains what each one does, and runs it in a terminal window with one click. Built for IT support and networking practice.
+A simplified GUI that lists essential system and network commands, explains what each one does, automates and runs it in a terminal window with one click. Built with help from ChatGPT and Claude for IT support and networking practice.
 
-- **Windows 11:** PowerShell + WinForms app (no install needed)
+- **Windows 11:** PowerShell + Exec (no install needed)
 - **Linux and macOS:** Python + Tkinter app
 
 Commands are grouped into **Network**, **Disk & Repair** and **System**, with search and category filters. Commands that need a target (for example `tracert` or `ping`) ask for it first. Commands that need administrator rights ask for elevation, and risky ones ask for confirmation.
@@ -10,17 +10,21 @@ Commands are grouped into **Network**, **Disk & Repair** and **System**, with se
 ## Files
 
 | File | Purpose |
-|---|---|
-| `CommandToolkit.ps1` | The Windows app |
-| `Launch-CommandToolkit.bat` | Double-click launcher for Windows (keep it in the same folder as the `.ps1`) |
+| --- | --- |
+| `Command-Toolkit.exe` | Standalone Windows app with light and dark modes. |
+| `Launch-CommandToolkit.bat` | Launches the PowerShell version. Keep it in the same folder as `CommandToolkit.ps1`. |
+| `CommandToolkit.ps1` | The PowerShell code file that allows you to modify and insert your own commands, used by the batch launcher. ||
 | `command_toolkit.py` | The Linux and macOS app |
 
 ## Usage
 
 ### Windows 11
-1. Download `CommandToolkit.ps1` and `Launch-CommandToolkit.bat` into the same folder.
-2. Double-click `Launch-CommandToolkit.bat`.
-3. If SmartScreen warns you, choose **More info > Run anyway**.
+1. Download the standalone executable `Command-Toolkit.exe`
+2. If SmartScreen warns you, choose **More info > Run anyway**.
+3. Download the PowerShell version `CommandToolkit.ps1` and `Launch-CommandToolkit.bat` into the same folder.
+4. Double-click `Launch-CommandToolkit.bat`.
+5. If SmartScreen warns you, choose **More info > Run anyway**.
+   
 
 ### Linux / macOS
 ```
